@@ -1,3 +1,5 @@
+> **Community API adapter (Roaming Rebel)**: This fork extends Tencent WePocketModel with a text-only, CPU-oriented OpenAI-compatible API, persistent model loading, streaming and tool-call translation for OpenCode. See [LOCAL_API.md](LOCAL_API.md) for installation, configuration, benchmarks and limitations. The upstream model and inference code are credited to Tencent and retain their original license. The adapter is experimental; keep the unauthenticated API on a trusted local network or loopback. Model weights are downloaded separately. The original upstream README follows.
+
 <h1 align="center">Unified Pocket Models for In-App Multimodal Intelligence</h1>
 
 <h3 align="center">WePocketModel (WePM)</h3>

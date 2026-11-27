@@ -1,0 +1,4 @@
+# Extra packages used by the local API adapter (serve/).
+# Everything else comes from inference/requirements.txt and requirements-gguf.txt.
+fastapi==0.165.0
+uvicorn==0.54.0

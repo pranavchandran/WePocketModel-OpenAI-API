@@ -29,3 +29,12 @@ examples/**/results/
 *.gguf
 /.cache/huggingface/
 /results/
+
+# Local API experiments and secrets
+/agent.py
+/agent_workspace/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

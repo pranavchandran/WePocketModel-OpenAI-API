@@ -1,0 +1,40 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "wepocket/wepocketmodel-2b",
+  "compaction": {
+    "auto": false
+  },
+  "providers": {
+    "wepocket": {
+      "name": "WePocketModel 1.0 2B (local)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://__WSL_IP__:8000/v1",
+        "encoding": "none",
+        "headerTimeout": 1800000,
+        "chunkTimeout": 600000
+      },
+      "compatibility": {
+        "maxTokensField": "max_tokens",
+        "streamUsage": true,
+        "requireFinishReason": true,
+        "supportsPromptCacheKey": false
+      },
+      "models": {
+        "wepocketmodel-2b": {
+          "name": "WePocketModel 1.0 2B Q4 (local)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 8192,
+            "input": 7680,
+            "output": 512
+          }
+        }
+      }
+    }
+  }
+}
